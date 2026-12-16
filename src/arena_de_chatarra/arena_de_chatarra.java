@@ -7,11 +7,21 @@ public class arena_de_chatarra {
 
 	public static void main(String[] args) {
 
-		Scanner scan = new Scanner(System.in);
+		Scanner scan_l = new Scanner(System.in);
+		Scanner scan_n = new Scanner(System.in);
 		Random rand = new Random();
 		
+		System.out.println("Que nombre le quieres poner a tu robot?");
+		
+		String nombreRobot = scan_l.nextLine();
+		int hpRobot = 30;
+		int ppRobot = 6;
+		
+		int vidaOxido = 36;
+		int dañoOxido = rand.nextInt(6) + 5;
+		
 		//Crear robot custom y pedirle el nombre (30hp 6pp (max))
-		//Crear Oxido (36hp)
+		//Crear Óxido (36hp)
 
 		//Menu --> Golpe basico / 2pp / -8hp
 		//Menu --> Descarga potente / 4pp / -14hp
@@ -28,36 +38,40 @@ public class arena_de_chatarra {
 		//FUNCION boolean tieneEnergia que devuelve true si tiene la energia requerida y sino false || boolean tieneEnergia (int energiaDisponible, int coste)
 		
 		
-		scan.close();
+		scan_l.close();
+		scan_n.close();
 	}
-	
-	public static void mostrarInfo (int vida, int energia) {
-		
-	}
-	
-	public static int aplicarDaño (int vida, int daño) {
-		
-		return vida;
-	}
-	
-	public static int recuperarVida (int vida, int cantidad, int vidaMaxima) {
-		
-		return vida;
-	}
-	
-	public static int recargarEnergia (int energia, int cantidad, int energiaMaxima) {
-		
-		return energia;
-	}
-	
-	public static boolean tieneEnergia (int energiaDisponible, int coste) {
 
-		if (energiaDisponible >= coste) {
-			return true;
-		} else {
-			return false;
-		}
+
+
+	
+public static void mostrarInfo (int vida, int energia) {
 		
+}
+
+public static int aplicarDaño (int vida, int daño) {
+		
+	return vida;
+}
+	
+public static int recuperarVida (int vida, int cantidad, int vidaMaxima) {
+		
+	return vida;
+}
+	
+public static int recargarEnergia (int energia, int cantidad, int energiaMaxima) {
+		
+	return energia;
+}
+	
+public static boolean tieneEnergia (int energiaDisponible, int coste) {
+
+	if (energiaDisponible >= coste) {
+		return true;
+	} else {
+		return false;
 	}
+		
+}
 
 }
