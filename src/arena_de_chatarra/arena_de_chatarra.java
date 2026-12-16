@@ -42,4 +42,36 @@ public class arena_de_chatarra {
 		scan_n.close();
 	}
 
+
+
+	
+public static void mostrarInfo (int vida, int energia) {
+		
+}
+
+public static int aplicarDaño (int vida, int daño) {
+		
+	return vida;
+}
+	
+public static int recuperarVida (int vida, int cantidad, int vidaMaxima) {
+		
+	return vida;
+}
+	
+public static int recargarEnergia (int energia, int cantidad, int energiaMaxima) {
+		
+	return energia;
+}
+	
+public static boolean tieneEnergia (int energiaDisponible, int coste) {
+
+	if (energiaDisponible >= coste) {
+		return true;
+	} else {
+		return false;
+	}
+		
+}
+
 }
