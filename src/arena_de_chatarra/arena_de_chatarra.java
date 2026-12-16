@@ -20,6 +20,8 @@ public class arena_de_chatarra {
 		int vidaOxido = 36;
 		int dañoOxido = rand.nextInt(6) + 5;
 		
+		mostrarInfo(nombreRobot, hpRobot, ppRobot, vidaOxido);
+		
 		//Crear robot custom y pedirle el nombre (30hp 6pp (max))
 		//Crear Óxido (36hp)
 
@@ -45,7 +47,7 @@ public class arena_de_chatarra {
 
 
 	
-public static void mostrarInfo (int vida, int energia) {
+public static void mostrarInfo (String nombreRobot, int vida, int energia, int vidaOxido) {
 		
 }
 
