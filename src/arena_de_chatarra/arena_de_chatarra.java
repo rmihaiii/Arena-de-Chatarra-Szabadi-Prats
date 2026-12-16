@@ -16,11 +16,14 @@ public class arena_de_chatarra {
 		String nombreRobot = scan_l.nextLine();
 		int hpRobot = 30;
 		int ppRobot = 6;
+		int eleccion = 0;
 		
 		int vidaOxido = 36;
 		int dañoOxido = rand.nextInt(6) + 5;
 		
 		mostrarInfo(nombreRobot, hpRobot, ppRobot, vidaOxido);
+		eleccion = scan_n.nextInt();
+		
 		
 		//Crear robot custom y pedirle el nombre (30hp 6pp (max))
 		//Crear Óxido (36hp)
@@ -48,7 +51,12 @@ public class arena_de_chatarra {
 
 	
 public static void mostrarInfo (String nombreRobot, int vida, int energia, int vidaOxido) {
-		
+	
+	System.out.println(nombreRobot + "	vida " + vida + "/30	Energía " + energia + "/6	Óxido " + vidaOxido + "/36");
+	System.out.println("1. Golpe");
+	System.out.println("2. Descarga");
+	System.out.println("3. Recargar");
+	System.out.println("4. Reparar");
 }
 
 public static int aplicarDaño (int vida, int daño) {
